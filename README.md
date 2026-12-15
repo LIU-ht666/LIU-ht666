@@ -4,9 +4,9 @@
 
 <a href="https://liuleo.cn/" target="_blank">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wind-bar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wind-bar-light.svg" />
-    <img alt="Leo — AI Solutions & Prototyping" src="./assets/wind-bar-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Leo — AI Solutions & Prototyping" src="./assets/header-light.svg" width="100%" />
   </picture>
 </a>
 
