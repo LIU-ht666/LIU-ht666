@@ -65,11 +65,10 @@ def render_posts(posts: list[dict]) -> str:
         else:
             link = BLOG_BASE_URL
 
-        item = f"- [{title}]({link})"
+        prefix = f"`{date_str}` · " if date_str else ""
+        item = f"- {prefix}[{title}]({link})"
         if summary and summary != title:
             item += f" — {summary}"
-        if date_str:
-            item += f" · `{date_str}`"
         lines.append(item)
 
     return "\n".join(lines)
