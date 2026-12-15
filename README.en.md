@@ -22,11 +22,17 @@
 Hi, I'm **Leo** — mostly building **AI solutions**, agent workflows, and small practical prototypes.
 Less interested in hype, more focused on untangling real-world workflows so AI can quietly and reliably get work done.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-light.svg" width="100%" />
-</picture>
+<br />
+
+<a href="https://liuleo.cn/" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/site-card-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/site-card-en-light.svg" />
+    <img alt="liuleo.cn — Personal Site, Portfolio, Interactive Lab & Writing" src="./assets/site-card-en-light.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
 
 ### Exploring
 

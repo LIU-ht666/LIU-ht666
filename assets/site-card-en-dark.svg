@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" fill="none">
+  <defs>
+    <linearGradient id="card-sheen-ed" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7fb89d" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip-ed">
+      <rect x="0.5" y="0.5" width="879" height="63" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .domain {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+      font-size: 14.5px;
+      font-weight: 600;
+      fill: #f1f5f9;
+      letter-spacing: -0.01em;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      font-size: 12.5px;
+      font-weight: 400;
+      fill: #94a3b8;
+    }
+    .cta {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #0f172a;
+    }
+    .dot-ring {
+      fill: #7fb89d;
+      opacity: 0.35;
+      transform-origin: 28px 32px;
+      animation: pulse 3s ease-in-out infinite;
+    }
+    .dot-core {
+      fill: #7fb89d;
+    }
+    .sheen {
+      animation: glide 7s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.3; }
+      50% { transform: scale(1.9); opacity: 0.04; }
+    }
+    @keyframes glide {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-ring, .sheen { animation: none; }
+    }
+  </style>
+
+  <!-- Card Container -->
+  <rect x="0.5" y="0.5" width="879" height="63" rx="12" fill="#131a22" stroke="#263342" stroke-width="1"/>
+  <g clip-path="url(#card-clip-ed)">
+    <rect x="0" y="0" width="220" height="1.8" fill="url(#card-sheen-ed)" class="sheen"/>
+  </g>
+
+  <!-- Left: Breathing Dot + Domain + Subtitle -->
+  <circle cx="28" cy="32" r="5" class="dot-ring"/>
+  <circle cx="28" cy="32" r="3.2" class="dot-core"/>
+  <text x="46" y="36.5" class="domain">liuleo.cn</text>
+  <text x="140" y="36" class="sub">·  Personal Site — Portfolio, Interactive Lab &amp; Writing</text>
+
+  <!-- Right: Clean CTA Pill -->
+  <rect x="756" y="16" width="104" height="32" rx="8" fill="#e2e8f0"/>
+  <text x="808" y="36" text-anchor="middle" class="cta">Visit Site ↗</text>
+</svg>
