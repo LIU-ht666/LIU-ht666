@@ -1,16 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" fill="none">
-  <defs>
-    <linearGradient id="wind-grad-l" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#4a7c66" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="wind-grad-l2" x1="20" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4a7c66" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#4a7c66" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
   <style>
     .label {
       font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
@@ -26,68 +14,13 @@
       fill: #64748b;
       letter-spacing: 0.03em;
     }
-    .breeze-1 {
-      stroke-dasharray: 90 190;
-      animation: flow 5.5s linear infinite;
-    }
-    .breeze-2 {
-      stroke-dasharray: 60 220;
-      animation: flow 7.2s linear infinite;
-      animation-delay: -2.4s;
-    }
-    .mote-1 {
-      fill: #4a7c66;
-      animation: drift 6s ease-in-out infinite;
-    }
-    .mote-2 {
-      fill: #3b82f6;
-      animation: drift 7.5s ease-in-out infinite;
-      animation-delay: -3s;
-    }
-    .dot-ring {
-      fill: #4a7c66;
-      opacity: 0.28;
-      transform-origin: 694px 22px;
-      animation: pulse 3.2s ease-in-out infinite;
-    }
-    .dot-core {
-      fill: #3f725c;
-    }
-    @keyframes flow {
-      0% { stroke-dashoffset: 280; }
-      100% { stroke-dashoffset: 0; }
-    }
-    @keyframes drift {
-      0% { transform: translate(0px, 2px); opacity: 0; }
-      25% { opacity: 0.75; }
-      75% { opacity: 0.6; }
-      100% { transform: translate(72px, -6px); opacity: 0; }
-    }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 0.25; }
-      50% { transform: scale(1.9); opacity: 0.03; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .breeze-1, .breeze-2, .mote-1, .mote-2, .dot-ring { animation: none; }
-    }
   </style>
-
-  <!-- Left: Delicate animated wind-breeze lines & sunlit motes -->
-  <path d="M 8 24 C 58 14, 112 32, 168 20 C 204 12, 232 22, 260 18" stroke="url(#wind-grad-l)" stroke-width="1.35" stroke-linecap="round" class="breeze-1"/>
-  <path d="M 28 29 C 78 22, 128 36, 184 26 C 212 21, 232 27, 250 25" stroke="url(#wind-grad-l2)" stroke-width="1" stroke-linecap="round" class="breeze-2"/>
-  <circle cx="56" cy="24" r="1.6" class="mote-1"/>
-  <circle cx="118" cy="22" r="1.4" class="mote-2"/>
 
   <!-- Center: Crisp identity -->
   <text x="440" y="26" text-anchor="middle">
     <tspan class="label">LEO</tspan>
     <tspan class="muted">  ·  AI SOLUTIONS &amp; PROTOTYPING</tspan>
   </text>
-
-  <!-- Right: Calm sunlit-sage status indicator -->
-  <circle cx="694" cy="22" r="4.2" class="dot-ring"/>
-  <circle cx="694" cy="22" r="2.7" class="dot-core"/>
-  <text x="706" y="25.5" class="muted">building in public · liuleo.cn</text>
 
   <!-- Bottom ultra-thin hairline -->
   <line x1="0" y1="43" x2="880" y2="43" stroke="#e2e8f0" stroke-width="1"/>
