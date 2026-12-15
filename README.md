@@ -1,19 +1,25 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Quiet misty green anime landscape" width="100%" />
+  <img src="./assets/banner.png" alt="Sunlit windswept anime landscape" width="100%" />
 </p>
 
-<p align="center">
-  <samp>
-    <strong>Leo</strong> &nbsp;&middot;&nbsp; AI Solutions &amp; Prototyping &nbsp;&middot;&nbsp;
-    <a href="https://liuleo.cn/">website</a> &nbsp;&middot;&nbsp;
-    <a href="https://liuleo.cn/blog.html">blog</a>
-  </samp>
-</p>
+<a href="https://liuleo.cn/" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wind-bar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wind-bar-light.svg" />
+    <img alt="Leo — AI Solutions & Prototyping" src="./assets/wind-bar-light.svg" width="100%" />
+  </picture>
+</a>
 
 <br />
 
 Hi, I'm **Leo** — 平时主要折腾 **AI 解决方案**、Agent 工作流和一些顺手的小原型。
 比起追逐概念，更喜欢把模糊的业务场景拆清楚，让 AI 在真实流程里安静、稳定地帮上忙。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
 ### Exploring
 
@@ -25,6 +31,12 @@ Hi, I'm **Leo** — 平时主要折腾 **AI 解决方案**、Agent 工作流和�
 <p>
   <samp>Cursor · Claude · OpenAI · MCP · Dify · Figma · TypeScript · Python</samp>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
 ### Recent Notes
 
@@ -40,7 +52,7 @@ Hi, I'm **Leo** — 平时主要折腾 **AI 解决方案**、Agent 工作流和�
 
 <p align="center">
   <samp>
-    <a href="https://liuleo.cn/">liuleo.cn</a> &nbsp;&middot;&nbsp;
-    <a href="https://liuleo.cn/blog.html">writing</a>
+    <a href="https://liuleo.cn/">website</a> &nbsp;&middot;&nbsp;
+    <a href="https://liuleo.cn/blog.html">blog</a>
   </samp>
 </p>

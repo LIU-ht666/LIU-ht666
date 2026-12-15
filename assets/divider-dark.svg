@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="12" viewBox="0 0 880 12" fill="none">
+  <defs>
+    <linearGradient id="shimmer-d" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7fb89d" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sweep {
+      animation: glide 6.5s ease-in-out infinite;
+    }
+    @keyframes glide {
+      0% { transform: translateX(-180px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none; opacity: 0; }
+    }
+  </style>
+  <line x1="0" y1="6" x2="880" y2="6" stroke="#222b36" stroke-width="1"/>
+  <rect x="0" y="5.25" width="180" height="1.5" rx="0.75" fill="url(#shimmer-d)" class="sweep"/>
+</svg>
