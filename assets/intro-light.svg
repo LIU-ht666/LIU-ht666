@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="86" viewBox="0 0 880 86" fill="none">
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      font-size: 23px;
+      font-weight: 600;
+      fill: #18201c;
+      letter-spacing: -0.02em;
+    }
+    .handle {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 400;
+      fill: #7b8a82;
+    }
+    .tagline {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      font-size: 13.5px;
+      font-weight: 400;
+      fill: #55635c;
+    }
+    .pill-text {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #3d5247;
+      letter-spacing: 0.03em;
+    }
+    .pulse-ring {
+      fill: #4d7c65;
+      opacity: 0.25;
+      animation: pulse 3s ease-in-out infinite;
+      transform-origin: 734px 37px;
+    }
+    .pulse-core {
+      fill: #3f6a55;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.22; }
+      50% { transform: scale(1.85); opacity: 0.04; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring { animation: none; opacity: 0.2; }
+    }
+  </style>
+
+  <!-- Left: Clean Independent Identity -->
+  <text x="2" y="34" class="name">Leo</text>
+  <text x="52" y="33" class="handle">@LIU-ht666</text>
+  <text x="2" y="59" class="tagline">AI Solutions &amp; Product Prototyping — 专注将 AI 能力转化为真实可用的业务解决方案</text>
+
+  <!-- Right: Calm Moss-Green Status Pill -->
+  <rect x="716" y="22" width="162" height="30" rx="15" fill="#f2f6f4" stroke="#dce5e0" stroke-width="1"/>
+  <circle cx="734" cy="37" r="4" class="pulse-ring"/>
+  <circle cx="734" cy="37" r="3" class="pulse-core"/>
+  <text x="747" y="41" class="pill-text">AI Solutions</text>
+
+  <!-- Bottom subtle hairline -->
+  <line x1="0" y1="82" x2="880" y2="82" stroke="#e4eae7" stroke-width="1"/>
+</svg>
