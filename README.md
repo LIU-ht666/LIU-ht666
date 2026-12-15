@@ -10,6 +10,13 @@
   </picture>
 </a>
 
+<p align="center">
+  <samp>
+    <strong>中文</strong> &nbsp;&middot;&nbsp;
+    <a href="https://github.com/LIU-ht666/LIU-ht666/blob/main/README.en.md">English</a>
+  </samp>
+</p>
+
 <br />
 
 Hi, I'm **Leo** — 平时主要折腾 **AI 解决方案**、Agent 工作流和一些顺手的小原型。

@@ -14,7 +14,8 @@ from pathlib import Path
 
 API_URL = "https://liuleo.cn/api/posts?limit=5"
 BLOG_BASE_URL = "https://liuleo.cn/blog.html"
-README_PATH = Path(__file__).resolve().parent.parent / "README.md"
+ROOT_DIR = Path(__file__).resolve().parent.parent
+TARGET_FILES = [ROOT_DIR / "README.md", ROOT_DIR / "README.en.md"]
 
 START_MARKER = "<!-- BLOG-POST-LIST:START -->"
 END_MARKER = "<!-- BLOG-POST-LIST:END -->"
@@ -74,20 +75,22 @@ def render_posts(posts: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def update_readme(rendered: str) -> bool:
-    content = README_PATH.read_text(encoding="utf-8")
+def update_file(path: Path, rendered: str) -> bool:
+    if not path.exists():
+        return False
+    content = path.read_text(encoding="utf-8")
     pattern = re.compile(
         rf"({re.escape(START_MARKER)})(.*?)({re.escape(END_MARKER)})",
         flags=re.DOTALL,
     )
     if not pattern.search(content):
-        raise RuntimeError(f"Markers {START_MARKER} / {END_MARKER} not found in README.md")
+        raise RuntimeError(f"Markers {START_MARKER} / {END_MARKER} not found in {path.name}")
 
     updated = pattern.sub(rf"\1\n{rendered}\n\3", content, count=1)
     if updated == content:
         return False
 
-    README_PATH.write_text(updated, encoding="utf-8")
+    path.write_text(updated, encoding="utf-8")
     return True
 
 
@@ -99,11 +102,11 @@ def main() -> int:
         return 1
 
     rendered = render_posts(posts)
-    changed = update_readme(rendered)
-    if changed:
-        print(f"Updated README.md with {len(posts)} posts.")
+    updated_files = [p.name for p in TARGET_FILES if update_file(p, rendered)]
+    if updated_files:
+        print(f"Updated {', '.join(updated_files)} with {len(posts)} posts.")
     else:
-        print("README.md is already up to date.")
+        print("All README files are already up to date.")
     return 0
 
 

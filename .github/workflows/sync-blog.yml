@@ -26,12 +26,12 @@ jobs:
 
       - name: Commit and push if updated
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md README.en.md; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md README.en.md
           git commit -m "chore: sync latest blog posts from liuleo.cn"
           git push
